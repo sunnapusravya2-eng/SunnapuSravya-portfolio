@@ -1,10 +1,34 @@
+
 .photo-frame {
   width: min(365px, 78vw);
   height: 420px;
   overflow: hidden;
-  border: none;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+  padding: 0;
   position: relative;
+}
+
+.photo-frame:after {
+  display: none !important;
+  content: none !important;
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+  border: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.photo-glow {
+  display: none !important;
 }
