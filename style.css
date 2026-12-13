@@ -167,3 +167,32 @@ html{scroll-behavior:auto}
 .reveal{opacity:1;transform:none;transition:none}
 *{transition:none!important}
 }
+
+/* REMOVE ALL PHOTO FRAME BORDERS */
+.photo-frame {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+.photo-frame::before,
+.photo-frame::after {
+  content: none !important;
+  display: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.profile-photo {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+
+.photo-glow {
+  display: none !important;
+}
+
